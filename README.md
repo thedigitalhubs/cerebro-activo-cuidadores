@@ -1,7 +1,8 @@
-# cerebro-activo-cuidadores
-Aplicación abierta para cuidadores de personas con Alzheimer, Parkinson y demencia vascular. Sin juegos, sin diagnóstico.
+# Cerebro Activo Caregivers
 
-## Licencias
+Cerebro Activo Caregivers — an open app for caregivers of people living with Alzheimer's, Parkinson's and vascular dementia.
 
-- El código de este repositorio se publica bajo la licencia MIT (ver `LICENSE`).
-- Las guías se publican bajo la licencia Creative Commons Atribución 4.0 Internacional (CC BY 4.0).
+## Licenses
+
+- The code in this repository is published under the MIT License (see `LICENSE`).
+- The guides are published under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
